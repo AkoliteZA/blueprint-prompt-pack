@@ -78,6 +78,15 @@ not:
 
 ## Relationship to the two source packs
 
+Blueprint Prompt Pack was made from the workflow boundaries of these two existing packs:
+
+- **Idea Workflow / `idea-superpowers-suite`** — source pack for broad idea capture, product/design thinking, UI-brief staging, and implementation handoff discipline.
+  - Public repo: https://github.com/AkoliteZA/hermes-agent-supwerpowers-chatgpt
+- **Goal Prompt Pack / `goal-prompt-pack`** — source pack for spec → UI mockups → final autonomous goal prompt packaging.
+  - Public repo: https://github.com/AkoliteZA/goal-prompt-pack
+
+Blueprint Prompt Pack is not a replacement for either source pack. It is the stricter bridge between them for UI-bearing apps where the UI must be decided before implementation starts.
+
 ### 1. Idea Workflow / `idea-superpowers-suite`
 
 Blueprint Prompt Pack borrows the **front-end product thinking** from the idea workflow.
