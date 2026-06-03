@@ -11,6 +11,17 @@ Core rule:
 - `skills/idea-workflow/blueprint-prompt-pack/SKILL.md` — Hermes skill definition
 - `skills/idea-workflow/blueprint-prompt-pack/templates/` — starter templates
 
+## Relationship to adjacent packs
+
+Blueprint Prompt Pack sits between the existing idea workflow and Goal Prompt Pack:
+
+- `idea-superpowers-suite` remains the broad idea/product workflow.
+- `idea-to-ui-design-brief` remains the focused UI brief skill.
+- `goal-prompt-pack` remains the standalone/plug-in autonomous goal prompt pack.
+- `blueprint-prompt-pack` is the stricter UI-first workflow: product idea → UI spec → mockups → UI build gate → implementation spec → `GOAL_PACK.md`.
+
+The Architect profile copies of the adjacent skills were updated to cross-reference this pack where relevant.
+
 ## Install into Architect profile
 
 ```bash
